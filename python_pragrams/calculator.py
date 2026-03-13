@@ -24,8 +24,8 @@ def check_pass(m1,m2,m3):
     else:
         return False
 
-mark1=input("enter mark1:")
-mark2=input("enter mark2:")
+mark1=int(input("enter mark1:"))
+mark2=int(input("enter mark2:"))
 mark3=input("enter mark 3:")
 
 total=calculate_total(mark1,mark2,mark3)
