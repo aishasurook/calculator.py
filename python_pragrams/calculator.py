@@ -26,7 +26,7 @@ def check_pass(m1,m2,m3):
 
 mark1=int(input("enter mark1:"))
 mark2=int(input("enter mark2:"))
-mark3=input("enter mark 3:")
+mark3=int(input("enter a mark3:"))
 
 total=calculate_total(mark1,mark2,mark3)
 average=calculate_average(total)
